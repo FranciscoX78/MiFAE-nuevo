@@ -19,7 +19,6 @@ export default function SectionEditor({
       <div className="phase-header">
         <div>
           <h3>{label}</h3>
-          <p>Agrega combo y items para esta fase.</p>
         </div>
         <button className="small-button" type="button" onClick={onAddCombo}>
           + Combo
