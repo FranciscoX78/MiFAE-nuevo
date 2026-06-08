@@ -2,7 +2,7 @@
 
 ## Preparar el repositorio
 
-1. Crea un repositorio en GitHub llamado `mifae`.
+1. Crea un repositorio en GitHub llamado `MiFAE-nuevo`.
 2. Clona el repositorio en tu máquina local o configura el remoto en tu proyecto existente.
 3. Asegúrate de que `package.json` y `vite.config.js` estén configurados correctamente.
 
@@ -46,7 +46,7 @@ El workflow de GitHub Actions `deploy.yml` hace lo siguiente:
 La URL final será:
 
 ```
-https://FranciscoX78.github.io/mifae/
+https://FranciscoX78.github.io/MiFAE-nuevo/
 ```
 
 Si el nombre del repositorio cambia, actualiza la propiedad `base` en `vite.config.js` al nombre correcto y repite el build.
